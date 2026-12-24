@@ -1,0 +1,10 @@
+{
+  "dictionary": "4X4_50",
+  "boards": [
+    {"name": "marker0", "rows": 1, "cols": 1, "ids": [0], "marker_length": 0.150},
+    {"name": "marker1", "rows": 1, "cols": 1, "ids": [1], "marker_length": 0.150},
+    {"name": "marker2", "rows": 1, "cols": 1, "ids": [2], "marker_length": 0.150},
+    {"name": "marker3", "rows": 1, "cols": 1, "ids": [3], "marker_length": 0.150},
+    {"name": "marker4", "rows": 1, "cols": 1, "ids": [4], "marker_length": 0.150}
+  ]
+}

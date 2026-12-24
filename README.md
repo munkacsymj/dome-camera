@@ -30,6 +30,38 @@ pip install -r requirements.txt
 `tkinter` is also needed for the GUI capture tools (on Debian/Ubuntu:
 `sudo apt install python3-tk`).
 
+## Making changes
+
+The `main` branch is protected. Nobody can push to it directly, force-push
+it, or delete it. Every change goes in through a pull request:
+
+1. Create a branch from an up-to-date `main`:
+
+   ```
+   git switch main && git pull
+   git switch -c my-change
+   ```
+
+2. Commit your changes on the branch and push it:
+
+   ```
+   git push -u origin my-change
+   ```
+
+3. Open a pull request against `main`, either on GitHub or with
+   `gh pr create --fill`.
+
+4. Wait for review. Every file is owned by @munkacsymj (see
+   [`.github/CODEOWNERS`](.github/CODEOWNERS)), and a PR can't be merged until
+   the code owner approves it. If you push new commits after the approval,
+   the approval is dismissed and the PR has to be reviewed again.
+
+5. Once approved, merge the PR and delete the branch.
+
+The repository owner can merge their own PRs without an approval, since GitHub
+doesn't let PR authors approve their own work. The owner still can't push to
+`main` directly.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

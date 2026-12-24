@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor backups
+*~
+\#*#
+.#*
+*.swp
+
+# Images and raw captures (kept outside the repo)
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.fits
+*.fit
+CAL_IMAGES/
+calib_images*/
+
+# Office lock files
+.~lock.*#

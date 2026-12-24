@@ -8,9 +8,9 @@ fiducial markers to measure and calibrate an observatory dome's position.
 | Folder                | What goes there                                                                                          |
 | --------------------- | -------------------------------------------------------------------------------------------------------- |
 | `tools/`              | Python scripts (capture, camera calibration, marker detection)                                           |
-| `tools/calib-camera/` | Python tools for generating the camera calibration data that goes into `camera-calibration`              |
-| `tools/calib-dome`    | Python tools for generating the dome rotation calibration data that goes into `dome-calibration/`        |
-| `tools/test-camera`   | Python tools for testing the camera itself, getting proper exposure time, resolution, illumination, etc. |
+| `tools/calib_camera/` | Python tools for generating the camera calibration data that goes into `camera-calibration`              |
+| `tools/calib_dome/`   | Python tools for generating the dome rotation calibration data that goes into `dome-calibration/`        |
+| `tools/test_camera/`  | Python tools for testing the camera itself, getting proper exposure time, resolution, illumination, etc. |
 | `config/`             | Marker / board layout files (JSON)                                                                       |
 | `camera-calibration/` | Camera calibration results (`.npz` / `.yml` from OpenCV)                                                 |
 | `dome-calibration/`   | System calibration results (transforming images into dome rotation angle)                                |
